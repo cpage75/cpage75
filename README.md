@@ -1,88 +1,53 @@
-
 <div align="center">
 
-# Hey, I'm Chris! 👋
+# Hey, I'm Chris 👋
 
-### Independent Developer | Homelab Enthusiast | Technology Tinkerer
+**Independent developer · Homelab tinkerer · Home Assistant builder**
 
-*Building practical software. Simplifying everyday life.*
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/cpage75)
+*Building practical software that makes everyday life a little easier.*
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+I build small, useful tools around my smart home and homelab, usually because I wanted something to work better and nothing quite did. Most of what I make runs on my own hardware, keeps data local, and plugs into Home Assistant.
 
-I'm an independent developer who enjoys building practical software, connecting systems, and finding better ways to automate everyday life.
+## Projects
 
-My interests span application development, smart home automation, self-hosted infrastructure, and artificial intelligence. I'm always exploring new technologies and turning ideas into useful solutions.
+### <img src="https://raw.githubusercontent.com/cpage75/birdfy-local-archive/main/custom_components/birdfy_archive/brand/icon.png" alt="" width="24" /> [Birdfy Local Archive](https://github.com/cpage75/birdfy-local-archive)
 
-## 🚀 What I'm Building
+A Home Assistant companion to Adam Kulik's [ha-birdfy](https://github.com/adkulik/ha-birdfy) that keeps a permanent, local record of every bird that visits your feeder.
 
-- 🖥️ Desktop, web, and mobile applications
-- 🏠 Smart home integrations and automations
-- 🖧 Self-hosted infrastructure and monitoring tools
-- 🤖 AI-powered applications and integrations
+- **Visit history that lasts**: no double counts after restarts, and missed visits are recovered automatically
+- **Local photos and videos**: saved to your own storage or a network share, with retention limits
+- **Statistics and dashboard cards**: latest visitor, monthly recap and a media gallery, with visual editors and no YAML
 
-## 🧩 Projects
+Install from **Settings → Marketplace → Add from link** (HA 2026.11+) or as a HACS custom repository.
 
-- **[Birdfy Local Archive](https://github.com/cpage75/birdfy-local-archive)**: a companion to Adam Kulik's [ha-birdfy](https://github.com/adkulik/ha-birdfy) that keeps a permanent local archive of bird visits, photos and videos, with statistics and dashboard cards.
+<!-- TODO: add a screenshot of the Monthly Recap or Latest Visitor card here, e.g.
+<img src="https://raw.githubusercontent.com/cpage75/birdfy-local-archive/main/docs/recap-card.png" alt="Birdfy Monthly Recap card" width="600" />
+-->
 
-## 🤝 Contributions
+## Contributions
 
-- **[HA-WinKiosk](https://github.com/kattcrazy/HA-WinKiosk)** by kattcrazy: fixed hardware brightness control and the Settings brightness slider (2 merged pull requests).
+- **[HA-WinKiosk](https://github.com/kattcrazy/HA-WinKiosk)** by kattcrazy: a Windows kiosk app for Home Assistant dashboards
+  - [#19](https://github.com/kattcrazy/HA-WinKiosk/pull/19): fixed hardware brightness control and the Settings slider
+  - [#21](https://github.com/kattcrazy/HA-WinKiosk/pull/21): fixed the brightness slider range capped at 10
 
-## 🛠️ Technologies & Tools
+## Tools I work with
 
-### Development
+**Code:** Python · C# / .NET · JavaScript · HTML / CSS
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Smart home:** Home Assistant · MQTT
 
-### Infrastructure & Self-Hosting
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![Synology](https://img.shields.io/badge/Synology-222222?style=for-the-badge&logo=synology&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### Automation & AI
-
-![Home Assistant](https://img.shields.io/badge/Home%20Assistant-03A9F4?style=for-the-badge&logo=homeassistant&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-
-## 🔧 Beyond the Code
-
-When I'm not developing software, you'll usually find me tinkering with my homelab, experimenting with smart home technology, or figuring out how to make something work just a little better.
-
-## ☕ Support My Work
-
-Enjoy my projects or find something I've built useful?
-
-Your support helps cover development costs, testing equipment, and the time spent creating and improving projects for the community.
-
-Every contribution is appreciated, but never expected.
-
-<div align="center">
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/cpage75)
-
-</div>
+**Homelab:** Linux · Docker · Proxmox · Synology · Ollama
 
 ---
 
 <div align="center">
 
-**Always building. Always learning.**
+If something I've built saves you time, a coffee is always appreciated, but never expected.
 
-Thanks for stopping by! 👋
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/cpage75)
 
 </div>
