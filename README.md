@@ -26,6 +26,14 @@ My interests span application development, smart home automation, self-hosted in
 - 🖧 Self-hosted infrastructure and monitoring tools
 - 🤖 AI-powered applications and integrations
 
+## 🧩 Projects
+
+- **[Birdfy Local Archive](https://github.com/cpage75/birdfy-local-archive)**: a companion to Adam Kulik's [ha-birdfy](https://github.com/adkulik/ha-birdfy) that keeps a permanent local archive of bird visits, photos and videos, with statistics and dashboard cards.
+
+## 🤝 Contributions
+
+- **[HA-WinKiosk](https://github.com/kattcrazy/HA-WinKiosk)** by kattcrazy: fixed hardware brightness control and the Settings brightness slider (2 merged pull requests).
+
 ## 🛠️ Technologies & Tools
 
 ### Development
